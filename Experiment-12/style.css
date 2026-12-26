@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+#chat {
+  position: fixed;
+  right: 20px;
+  bottom: 60px;
+  width: min(300px, 100% - 64px);
+  border: 1px solid gray;
+  padding: 10px;
+  background: white;
+}
+#messages {
+  height: min(250px, 45vh);
+  overflow: auto;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}

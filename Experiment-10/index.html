@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>REST API Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h2>Pokémon browser</h2>
+        <form id="pokeForm">
+          <input id="pokeName" placeholder="Pokémon name" /><button>
+            Search
+          </button>
+        </form>
+        <div id="pokemon"></div>
+        <p>
+          <button id="prev">Previous</button> <span id="page">Page 1</span>
+          <button id="next">Next</button>
+        </p>
+        <div id="browse"></div>
+        <h3>My team (max 6)</h3>
+        <div id="team"></div>
+      </section>
+      <section>
+        <h2>Weather search</h2>
+        <form id="weatherForm">
+          <input id="city" placeholder="Enter city" /><button>Search</button>
+        </form>
+        <div id="weather"></div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+    <form
+      action="#"
+      method="post"
+      onsubmit="
+        event.preventDefault();
+        this.querySelector('output').value = 'Valid registration details.';
+      "
+      onreset="this.querySelector('output').value = ''"
+    >
+      <fieldset>
+        <legend>Personal Details</legend>
+        <label
+          >Full Name <input name="fullname" required placeholder="Full name"
+        /></label>
+        <label
+          >Email
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="name@example.com"
+        /></label>
+        <label
+          >Mobile
+          <input
+            type="tel"
+            name="mobile"
+            placeholder="10 digits"
+            required
+            pattern="[6-9][0-9]{9}"
+            title="10 digits starting with 6, 7, 8 or 9"
+        /></label>
+        <label
+          >Date of Birth
+          <input
+            type="date"
+            name="dob"
+            min="1990-01-01"
+            max="2010-12-31"
+            required
+        /></label>
+        <fieldset>
+          <legend>Gender</legend>
+          <label
+            ><input
+              type="radio"
+              name="gender"
+              value="Male"
+              required
+            />Male</label
+          ><label
+            ><input
+              type="radio"
+              name="gender"
+              value="Female"
+              required
+            />Female</label
+          ><label
+            ><input
+              type="radio"
+              name="gender"
+              value="Other"
+              required
+            />Other</label
+          >
+        </fieldset>
+      </fieldset>
+      <label
+        ><input type="checkbox" required />I confirm the details above are
+        correct.</label
+      >
+      <p><button>Register</button> <button type="reset">Clear Form</button></p>
+      <output></output>
+    </form>
+  </body>
+</html>

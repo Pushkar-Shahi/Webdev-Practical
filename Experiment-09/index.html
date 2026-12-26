@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Development Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h2>Web Development Quiz</h2>
+        <div id="startScreen">
+          <select id="difficulty" aria-label="Difficulty">
+            <option value="20">Easy</option>
+            <option value="15">Medium</option>
+            <option value="10">Hard</option>
+          </select>
+          <button id="start">Start quiz</button>
+        </div>
+        <div id="quiz" class="hidden">
+          <p id="time"></p>
+          <div class="track"><div id="bar"></div></div>
+          <h3 id="question"></h3>
+          <div id="options"></div>
+          <p id="score"></p>
+        </div>
+        <div id="result" class="hidden">
+          <h3 id="final"></h3>
+          <input id="name" placeholder="Your name" /><button id="toggle">
+            Emoji
+          </button>
+          <div id="picker" class="hidden">
+            <select id="category" aria-label="Category">
+              <option>Faces</option>
+              <option>Animals</option>
+              <option>Food</option></select
+            ><input id="search" placeholder="Search emoji" />
+            <div id="emojis"></div>
+          </div>
+          <button id="save">Save Score</button>
+          <button id="again">Play again</button>
+        </div>
+      </section>
+      <aside>
+        <h2>Leaderboard · Top 5</h2>
+        <ol id="leader"></ol>
+      </aside>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

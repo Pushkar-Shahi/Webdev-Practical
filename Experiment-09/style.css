@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font: 16px Arial;
+  margin: 0;
+  padding: 24px;
+  background: #eef2f7;
+  color: #17243b;
+}
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+section,
+aside {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #17243b18;
+  flex: 1 1 300px;
+  max-width: 480px;
+  min-width: 0;
+}
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px;
+  border: 1px solid #bbc7d7;
+  border-radius: 6px;
+  margin: 4px 0;
+  max-width: 100%;
+}
+button {
+  cursor: pointer;
+  background: #e7efff;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+input {
+  min-width: 0;
+  flex: 1;
+}
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+  section,
+  aside {
+    padding: 12px;
+  }
+}
+#options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+#options .right {
+  background: #bbf7d0;
+}
+#options .wrong {
+  background: #fecaca;
+}
+.hidden {
+  display: none !important;
+}
+.track {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+#bar {
+  height: 100%;
+  background: #2563eb;
+  transition: width 0.2s;
+}
+li {
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+li.mine {
+  background: #dbeafe;
+  border-radius: 6px;
+}
+#picker {
+  border: 1px solid #bbc7d7;
+  padding: 10px;
+  border-radius: 8px;
+}
+#emojis button {
+  font-size: 23px;
+  margin: 4px;
+}

@@ -1,0 +1,114 @@
+:root {
+  --bg: #eef2f7;
+  --card: white;
+  --text: #18243a;
+  --line: #cbd5e1;
+  --accent: #2459a9;
+}
+html[data-theme="dark"] {
+  --bg: #151c2c;
+  --card: #253149;
+  --text: #f1f5f9;
+  --line: #51617c;
+  --accent: #416fbd;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px;
+  font:
+    16px Arial,
+    sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+main {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+header {
+  max-width: 850px;
+  margin: 0 auto 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 12px;
+}
+h1,
+h2 {
+  margin: 0 0 12px;
+}
+form,
+.row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+input {
+  min-width: 0;
+  flex: 1;
+  color: var(--text);
+  background: var(--card);
+}
+button {
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+ul,
+ol {
+  padding-left: 22px;
+}
+li {
+  margin: 8px 0;
+}
+li button {
+  padding: 3px 7px;
+  margin-left: 8px;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.mine {
+  background: #dbeafe;
+  color: #18243a;
+}
+#options {
+  display: grid;
+  gap: 5px;
+}
+small {
+  display: block;
+  margin: 8px 0;
+}
+@media (max-width: 650px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  body {
+    padding: 12px;
+  }
+}
